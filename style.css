@@ -1,401 +1,239 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800;900&display=swap');
+
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 body {
-    background: #090909;
-    color: #f5f5f5;
-    font-family: Arial, "Noto Sans KR", sans-serif;
-    overflow-x: hidden;
+  background: #0b0b0f;
+  color: #f5f5f5;
+  font-family: 'Pretendard', sans-serif;
 }
 
-body::before {
-    content: "";
-    position: fixed;
-    width: 600px;
-    height: 600px;
-    top: -300px;
-    right: -200px;
-    background: #ff004c;
-    opacity: 0.12;
-    filter: blur(150px);
-    pointer-events: none;
-}
-
-body::after {
-    content: "";
-    position: fixed;
-    width: 500px;
-    height: 500px;
-    bottom: -300px;
-    left: -200px;
-    background: #5d4aff;
-    opacity: 0.12;
-    filter: blur(150px);
-    pointer-events: none;
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
 header {
-    width: 100%;
-    max-width: 1200px;
-    margin: auto;
-    padding: 30px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: relative;
-    z-index: 10;
+  height: 75px;
+  padding: 0 9%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #25252d;
 }
 
 .logo {
-    font-size: 25px;
-    font-weight: 900;
-    letter-spacing: -2px;
+  font-size: 25px;
+  font-weight: 900;
 }
 
-.logo span {
-    color: #ff174f;
-    font-size: 11px;
-    vertical-align: top;
-    margin-left: 3px;
+.logo span,
+.hero h1 span,
+.section h2 span {
+  color: #ff3d65;
 }
 
 nav {
-    display: flex;
-    gap: 30px;
+  display: flex;
+  gap: 30px;
 }
 
 nav a {
-    color: #777;
-    text-decoration: none;
-    font-size: 12px;
-    font-weight: bold;
-    transition: 0.2s;
+  color: #aaa;
+  font-size: 13px;
+  transition: 0.2s;
 }
 
 nav a:hover {
-    color: white;
-}
-
-main {
-    position: relative;
-    z-index: 2;
+  color: #ff3d65;
 }
 
 .hero {
-    min-height: 720px;
-    max-width: 1200px;
-    margin: auto;
-    padding: 150px 30px 100px;
-    position: relative;
+  min-height: 650px;
+  padding: 150px 9%;
+  background:
+    radial-gradient(ellipse at 75% 40%, #38202d 0%, transparent 45%),
+    #0b0b0f;
 }
 
-.small-text {
-    color: #777;
-    font-size: 13px;
-    margin-bottom: 25px;
+.eyebrow {
+  color: #ff5476;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
 }
 
 .hero h1 {
-    font-size: clamp(80px, 17vw, 210px);
-    line-height: 0.8;
-    letter-spacing: -15px;
-    font-weight: 1000;
-    margin-left: -10px;
-
-    text-shadow:
-        5px 5px 0 #ff174f,
-        -4px -4px 0 #4c40ff;
-
-    transition: 0.2s;
+  font-size: clamp(55px, 8vw, 100px);
+  line-height: 1.1;
+  font-weight: 900;
+  letter-spacing: -5px;
 }
 
-.hero h1:hover {
-    transform: skew(-8deg) rotate(-1deg);
-
-    text-shadow:
-        10px 4px 0 #ff174f,
-        -10px -5px 0 #4c40ff;
+.hero-description {
+  color: #aaa;
+  margin: 30px 0;
+  line-height: 1.8;
 }
 
-.glitch-text {
-    display: inline-block;
-    margin-top: 40px;
-    background: white;
-    color: black;
-    padding: 12px 20px;
-    font-size: 20px;
-    font-weight: 900;
-    transform: rotate(-2deg);
-    box-shadow: 8px 8px 0 #ff174f;
+.main-button {
+  display: inline-block;
+  padding: 15px 25px;
+  background: #ff3d65;
+  border-radius: 6px;
+  font-weight: 700;
+  transition: 0.2s;
 }
 
-.hero p {
-    margin-top: 35px;
-    color: #999;
-    line-height: 2;
-    font-size: 15px;
+.main-button:hover {
+  background: #ff6b88;
+  transform: translateY(-3px);
 }
 
-.youtube-button {
-    display: inline-block;
-    margin-top: 35px;
-    padding: 17px 28px;
-    background: #ff174f;
-    color: white;
-    text-decoration: none;
-    font-weight: 900;
-    border-radius: 5px;
-    transition: 0.2s;
+.section {
+  padding: 110px 9%;
+  border-top: 1px solid #25252d;
 }
 
-.youtube-button:hover {
-    transform: translateY(-5px) rotate(1deg);
-    box-shadow: 8px 8px 0 #fff;
+.section h2 {
+  font-size: clamp(35px, 5vw, 55px);
+  font-weight: 900;
+  margin-bottom: 35px;
+  letter-spacing: -2px;
 }
 
-section:not(.hero) {
-    max-width: 1000px;
-    margin: auto;
-    padding: 120px 30px;
+.about p:last-child {
+  color: #aaa;
+  font-size: 18px;
+  line-height: 2;
 }
 
-.section-title {
-    font-size: 12px;
-    color: #777;
-    letter-spacing: 4px;
-    margin-bottom: 40px;
+.featured {
+  background: #101016;
 }
 
-.section-title span {
-    color: #ff174f;
-    margin-right: 15px;
+.video-card {
+  max-width: 850px;
+  background: #191920;
+  border: 1px solid #30303a;
+  border-radius: 12px;
+  overflow: hidden;
 }
 
-.about-box {
-    border: 1px solid #222;
-    background: rgba(255, 255, 255, 0.02);
-    padding: 50px;
-    display: flex;
-    gap: 40px;
-    align-items: center;
-    transition: 0.3s;
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
 }
 
-.about-box:hover {
-    border-color: #444;
-    transform: translateY(-5px);
+.video-frame iframe {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
-.emoji {
-    font-size: 80px;
-    filter: grayscale(1);
-    transition: 0.3s;
+.video-info {
+  padding: 25px;
 }
 
-.about-box:hover .emoji {
-    filter: none;
-    transform: rotate(15deg) scale(1.1);
+.video-label {
+  color: #ff5476;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+  margin-bottom: 12px;
 }
 
-.about-box h2 {
-    font-size: 28px;
-    margin-bottom: 20px;
+.video-info h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
 }
 
-.about-box p {
-    color: #aaa;
-    line-height: 2;
+.video-info a {
+  color: #aaa;
+  font-size: 14px;
 }
 
-.about-box .small {
-    margin-top: 20px;
-    font-size: 11px;
-    color: #555;
+.video-info a:hover {
+  color: #ff5476;
 }
 
-.channel-card {
-    border: 1px solid #292929;
-    padding: 40px;
-    display: flex;
-    align-items: center;
-    gap: 30px;
-
-    background:
-        linear-gradient(
-            120deg,
-            rgba(255, 23, 79, 0.05),
-            transparent
-        );
-
-    transition: 0.3s;
+.subscriber-card {
+  display: inline-block;
+  padding: 35px 50px;
+  margin-bottom: 35px;
+  background: #191920;
+  border: 1px solid #30303a;
+  border-radius: 12px;
 }
 
-.channel-card:hover {
-    border-color: #ff174f;
-    transform: translateX(5px);
+.subscriber-card p {
+  color: #aaa;
+  margin-bottom: 15px;
 }
 
-.channel-icon {
-    width: 80px;
-    height: 80px;
-    border-radius: 50%;
-    background: #ff174f;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    font-size: 30px;
-    flex-shrink: 0;
+.subscriber-card h3 {
+  font-size: 48px;
+  color: #ff5476;
+  margin-bottom: 8px;
 }
 
-.channel-info {
-    flex: 1;
-}
-
-.channel-info h2 {
-    font-size: 30px;
-}
-
-.channel-info p {
-    color: #777;
-    margin-top: 7px;
-}
-
-.fake-stats {
-    display: flex;
-    gap: 35px;
-    margin-top: 25px;
-}
-
-.fake-stats div {
-    display: flex;
-    flex-direction: column;
-}
-
-.fake-stats strong {
-    font-size: 20px;
-}
-
-.fake-stats span {
-    color: #555;
-    font-size: 10px;
-    margin-top: 4px;
-}
-
-.go-button {
-    color: white;
-    text-decoration: none;
-    border: 1px solid #444;
-    padding: 13px 18px;
-    font-size: 12px;
-    font-weight: bold;
-    transition: 0.2s;
-}
-
-.go-button:hover {
-    background: white;
-    color: black;
-}
-
-.quote {
-    text-align: center;
-    min-height: 400px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.quote p {
-    font-size: 35px;
-    font-weight: 900;
-    line-height: 1.4;
-    letter-spacing: -2px;
+.subscriber-card span {
+  color: #777;
+  font-size: 11px;
+  letter-spacing: 3px;
 }
 
 footer {
-    max-width: 1000px;
-    margin: auto;
-    padding: 30px;
-
-    border-top: 1px solid #222;
-
-    display: flex;
-    justify-content: space-between;
-
-    color: #444;
-    font-size: 11px;
-}
-
-footer a {
-    color: #666;
-    text-decoration: none;
-}
-
-footer a:hover {
-    color: white;
+  padding: 35px 9%;
+  border-top: 1px solid #25252d;
+  color: #666;
+  font-size: 12px;
+  line-height: 2;
 }
 
 @media (max-width: 600px) {
+  header {
+    padding: 0 5%;
+  }
 
-    header {
-        padding: 25px 20px;
-    }
+  nav {
+    gap: 12px;
+  }
 
-    nav {
-        display: none;
-    }
+  nav a {
+    font-size: 11px;
+  }
 
-    .hero {
-        min-height: 650px;
-        padding: 130px 20px 80px;
-    }
+  .hero {
+    padding: 120px 7%;
+    min-height: 550px;
+  }
 
-    .hero h1 {
-        font-size: 80px;
-        letter-spacing: -8px;
-    }
+  .hero h1 {
+    letter-spacing: -3px;
+  }
 
-    .glitch-text {
-        font-size: 15px;
-    }
+  .section {
+    padding: 80px 7%;
+  }
 
-    section:not(.hero) {
-        padding: 80px 20px;
-    }
+  .subscriber-card {
+    padding: 25px;
+  }
 
-    .about-box {
-        padding: 30px;
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .channel-card {
-        padding: 30px;
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .channel-icon {
-        width: 60px;
-        height: 60px;
-        font-size: 23px;
-    }
-
-    .go-button {
-        width: 100%;
-        text-align: center;
-    }
-
-    .quote p {
-        font-size: 25px;
-    }
+  .subscriber-card h3 {
+    font-size: 38px;
+  }
 }
