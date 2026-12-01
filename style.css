@@ -1,0 +1,401 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090909;
+    color: #f5f5f5;
+    font-family: Arial, "Noto Sans KR", sans-serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    top: -300px;
+    right: -200px;
+    background: #ff004c;
+    opacity: 0.12;
+    filter: blur(150px);
+    pointer-events: none;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    bottom: -300px;
+    left: -200px;
+    background: #5d4aff;
+    opacity: 0.12;
+    filter: blur(150px);
+    pointer-events: none;
+}
+
+header {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: #ff174f;
+    font-size: 11px;
+    vertical-align: top;
+    margin-left: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #777;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+main {
+    position: relative;
+    z-index: 2;
+}
+
+.hero {
+    min-height: 720px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 150px 30px 100px;
+    position: relative;
+}
+
+.small-text {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(80px, 17vw, 210px);
+    line-height: 0.8;
+    letter-spacing: -15px;
+    font-weight: 1000;
+    margin-left: -10px;
+
+    text-shadow:
+        5px 5px 0 #ff174f,
+        -4px -4px 0 #4c40ff;
+
+    transition: 0.2s;
+}
+
+.hero h1:hover {
+    transform: skew(-8deg) rotate(-1deg);
+
+    text-shadow:
+        10px 4px 0 #ff174f,
+        -10px -5px 0 #4c40ff;
+}
+
+.glitch-text {
+    display: inline-block;
+    margin-top: 40px;
+    background: white;
+    color: black;
+    padding: 12px 20px;
+    font-size: 20px;
+    font-weight: 900;
+    transform: rotate(-2deg);
+    box-shadow: 8px 8px 0 #ff174f;
+}
+
+.hero p {
+    margin-top: 35px;
+    color: #999;
+    line-height: 2;
+    font-size: 15px;
+}
+
+.youtube-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 17px 28px;
+    background: #ff174f;
+    color: white;
+    text-decoration: none;
+    font-weight: 900;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.youtube-button:hover {
+    transform: translateY(-5px) rotate(1deg);
+    box-shadow: 8px 8px 0 #fff;
+}
+
+section:not(.hero) {
+    max-width: 1000px;
+    margin: auto;
+    padding: 120px 30px;
+}
+
+.section-title {
+    font-size: 12px;
+    color: #777;
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+}
+
+.section-title span {
+    color: #ff174f;
+    margin-right: 15px;
+}
+
+.about-box {
+    border: 1px solid #222;
+    background: rgba(255, 255, 255, 0.02);
+    padding: 50px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.about-box:hover {
+    border-color: #444;
+    transform: translateY(-5px);
+}
+
+.emoji {
+    font-size: 80px;
+    filter: grayscale(1);
+    transition: 0.3s;
+}
+
+.about-box:hover .emoji {
+    filter: none;
+    transform: rotate(15deg) scale(1.1);
+}
+
+.about-box h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about-box p {
+    color: #aaa;
+    line-height: 2;
+}
+
+.about-box .small {
+    margin-top: 20px;
+    font-size: 11px;
+    color: #555;
+}
+
+.channel-card {
+    border: 1px solid #292929;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    background:
+        linear-gradient(
+            120deg,
+            rgba(255, 23, 79, 0.05),
+            transparent
+        );
+
+    transition: 0.3s;
+}
+
+.channel-card:hover {
+    border-color: #ff174f;
+    transform: translateX(5px);
+}
+
+.channel-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #ff174f;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 30px;
+    flex-shrink: 0;
+}
+
+.channel-info {
+    flex: 1;
+}
+
+.channel-info h2 {
+    font-size: 30px;
+}
+
+.channel-info p {
+    color: #777;
+    margin-top: 7px;
+}
+
+.fake-stats {
+    display: flex;
+    gap: 35px;
+    margin-top: 25px;
+}
+
+.fake-stats div {
+    display: flex;
+    flex-direction: column;
+}
+
+.fake-stats strong {
+    font-size: 20px;
+}
+
+.fake-stats span {
+    color: #555;
+    font-size: 10px;
+    margin-top: 4px;
+}
+
+.go-button {
+    color: white;
+    text-decoration: none;
+    border: 1px solid #444;
+    padding: 13px 18px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.go-button:hover {
+    background: white;
+    color: black;
+}
+
+.quote {
+    text-align: center;
+    min-height: 400px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.quote p {
+    font-size: 35px;
+    font-weight: 900;
+    line-height: 1.4;
+    letter-spacing: -2px;
+}
+
+footer {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+
+    border-top: 1px solid #222;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: #444;
+    font-size: 11px;
+}
+
+footer a {
+    color: #666;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 25px 20px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        min-height: 650px;
+        padding: 130px 20px 80px;
+    }
+
+    .hero h1 {
+        font-size: 80px;
+        letter-spacing: -8px;
+    }
+
+    .glitch-text {
+        font-size: 15px;
+    }
+
+    section:not(.hero) {
+        padding: 80px 20px;
+    }
+
+    .about-box {
+        padding: 30px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .channel-card {
+        padding: 30px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .channel-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 23px;
+    }
+
+    .go-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .quote p {
+        font-size: 25px;
+    }
+}
