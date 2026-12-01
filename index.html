@@ -1,163 +1,89 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>변크드</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>변크드 | 공식 홈페이지</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <div class="logo">변크드<span>™</span></div>
-
+  <header>
+    <a href="#" class="logo">변크드<span>.</span></a>
     <nav>
-        <a href="#about">ABOUT</a>
-        <a href="#channel">CHANNEL</a>
+      <a href="#about">ABOUT</a>
+      <a href="#featured">VIDEO</a>
+      <a href="#channel">CHANNEL</a>
     </nav>
-</header>
+  </header>
 
-<main>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">WELCOME TO MY CHANNEL</p>
+      <h1>평범함을<br>거부하는 <span>변크드</span></h1>
+      <p class="hero-description">
+        재밌는 순간을 기록하고 공유합니다.
+      </p>
+      <a class="main-button" href="https://www.youtube.com/@byunkd" target="_blank">
+        유튜브 채널 방문하기 ↗
+      </a>
+    </section>
 
-<section class="hero">
+    <section id="about" class="about section">
+      <p class="eyebrow">01 / ABOUT</p>
+      <h2>WHO IS <span>변크드?</span></h2>
+      <p>
+        게임도 하고, 웃긴 일도 만들고,<br>
+        그냥 재밌게 살아가는 채널입니다.
+      </p>
+    </section>
 
-    <div class="small-text">
-        ⚠ 이 홈페이지는 별 의미가 없습니다.
-    </div>
+    <section id="featured" class="featured section">
+      <p class="eyebrow">02 / FEATURED VIDEO</p>
+      <h2>THIS IS <span>MY VIDEO.</span></h2>
 
-    <h1>변크드</h1>
-
-    <div class="glitch-text">
-        게임하고 쓸데없는 짓 합니다.
-    </div>
-
-    <p>
-        재미있으면 올리고<br>
-        재미없어도 일단 올립니다.
-    </p>
-
-    <a class="youtube-button"
-       href="https://www.youtube.com/@byunkd"
-       target="_blank">
-        ▶ 유튜브 보러가기
-    </a>
-
-</section>
-
-
-<section id="about">
-
-    <div class="section-title">
-        <span>01</span> ABOUT
-    </div>
-
-    <div class="about-box">
-
-        <div class="emoji">
-            🗿
+      <div class="video-card">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/FFO23lo4H_o"
+            title="변크드 대표 영상"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
         </div>
-
-        <div>
-            <h2>그래서 변크드가 뭐하는 곳인데?</h2>
-
-            <p>
-                게임을 합니다.<br>
-                가끔 이상한 것도 합니다.<br>
-                그리고 그걸 영상으로 만듭니다.
-            </p>
-
-            <p class="small">
-                ※ 본인도 정확히 뭐하는 채널인지 모름
-            </p>
+        <div class="video-info">
+          <p class="video-label">PICKED VIDEO</p>
+          <h3 id="video-title">변크드의 대표 영상</h3>
+          <a href="https://youtu.be/FFO23lo4H_o" target="_blank">
+            유튜브에서 보기 ↗
+          </a>
         </div>
+      </div>
+    </section>
 
-    </div>
+    <section id="channel" class="channel section">
+      <p class="eyebrow">03 / CHANNEL</p>
+      <h2>SUBSCRIBERS</h2>
 
-</section>
+      <div class="subscriber-card">
+        <p>현재 구독자 수</p>
+        <h3 id="subscriber-count">불러오는 중...</h3>
+        <span>SUBSCRIBERS</span>
+      </div>
 
+      <a class="main-button" href="https://www.youtube.com/@byunkd" target="_blank">
+        구독하러 가기 ↗
+      </a>
+    </section>
+  </main>
 
-<section id="channel">
+  <footer>
+    <p>© 2026 BYUNKD. ALL RIGHTS RESERVED.</p>
+    <p>Made with questionable confidence.</p>
+  </footer>
 
-    <div class="section-title">
-        <span>02</span> CHANNEL
-    </div>
-
-    <div class="channel-card">
-
-        <div class="channel-icon">
-            ▶
-        </div>
-
-        <div class="channel-info">
-
-            <h2>변크드</h2>
-
-            <p>
-                게임 / 잡겜 / 아무튼 영상
-            </p>
-
-            <div class="fake-stats">
-
-                <div>
-                    <strong>∞</strong>
-                    <span>업로드 예정</span>
-                </div>
-
-                <div>
-                    <strong>0</strong>
-                    <span>정상적인 영상</span>
-                </div>
-
-            </div>
-
-        </div>
-
-        <a href="https://www.youtube.com/@byunkd"
-           target="_blank"
-           class="go-button">
-            채널 입장 →
-        </a>
-
-    </div>
-
-</section>
-
-
-<section class="quote">
-
-    <div>
-
-        <p>
-            구독은 선택입니다.<br>
-            하지만 안 하면<br>
-            제가 조금 섭섭합니다.
-        </p>
-
-    </div>
-
-</section>
-
-</main>
-
-<footer>
-
-    <div>
-        © 2026 BYUNKD
-    </div>
-
-    <div>
-        <a href="https://www.youtube.com/@byunkd"
-           target="_blank">
-            YouTube ↗
-        </a>
-    </div>
-
-</footer>
-
-<script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 </html>
